@@ -28,7 +28,7 @@ const Skills: React.FC = () => {
   const duplicatedSkills = [...skills, ...skills];
 
   return (
-    <section className="py-20 bg-background/50 border-y border-border/20 overflow-hidden">
+    <section className="py-8 sm:py-12 md:py-20 bg-background/50 border-y border-border/20 overflow-hidden">
       <div className="container mx-auto px-6 relative">
         {/* Gradient overlays for smooth fading at edges */}
         <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-background to-transparent z-10 pointer-events-none" />

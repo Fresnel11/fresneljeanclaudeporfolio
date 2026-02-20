@@ -27,21 +27,17 @@ export const translations = {
       title: 'Projets',
       viewGithub: 'Voir Github',
       viewProject: 'Voir le projet',
-      battleship: {
-        title: 'Bataille Navale',
-        description: 'Utilisation des composants Javascript pour implémenter des structures de données de base à travers le jeu de bataille navale. Utilisation d\'un terminal pour afficher les navires et suivre où les navires sont touchés ou manqués.'
+      eLocation: {
+        title: 'E-Location',
+        description: 'Plateforme de location d’appartements et biens immobiliers au Bénin. Permet de chercher des biens (appartements, maisons, studios), filtrer par type/prix/localisation, voir les détails et contacter les propriétaires.\n\n⚠️ Projet en cours de développement - Interface fonctionnelle, accès limité.',
       },
-      movieApi: {
-        title: 'API Titres de Films',
-        description: 'Utilise une API publique de films pour construire une liste de collection de films qui trie de A à Z ou vice versa. Elle compte aussi combien de films dans chaque conteneur et ajoute les films favoris de l\'utilisateur dans un autre conteneur.'
+      otakuPlay: {
+        title: 'Otaku Play Studio',
+        description: 'Interface web inspirée de la culture anime et gaming. Propose une exploration visuelle de contenus otaku avec un design moderne et interactif.\n\n⚠️ Projet toujours en développement : certaines fonctionnalités futures sont prévues mais non actives pour l’inst',
       },
-      calculator: {
-        title: 'Calculatrice Javascript',
-        description: 'Utilise des concepts d\'algorithmes simples en Javascript pour produire un résultat arithmétique dans un terminal.'
-      },
-      saasLanding: {
-        title: 'Page d\'Accueil SaaS',
-        description: 'Utilisation des concepts HTML comme créer un formulaire et un squelette de base. Elle utilise aussi des composants des éléments grid et flexbox pour produire une page d\'accueil.'
+      artisanConnect: {
+        title: 'ArtisanConnect',
+        description: 'Plateforme collaborative mettant en relation artisans et clients. Développé en équipe, ce projet facilite la découverte de prestataires qualifiés et la prise de contact directe.\n\n⚠️ Version en cours de développement - UI et navigation fonctionnelles.',
       }
     },
     contact: {
@@ -88,21 +84,17 @@ export const translations = {
       title: 'Projects',
       viewGithub: 'View Github',
       viewProject: 'View project',
-      battleship: {
-        title: 'Battleship',
-        description: 'Used components of Javascript to implement basic data structures through the game of Battleship. Used a terminal to display ships and tracked where ships are hit or missed.'
+      eLocation: {
+        title: 'E-Location',
+        description: 'Real estate rental platform in Benin. Search for houses/apartments, filter by type/price/location, view details, and contact owners directly.\n\n⚠️ Work in Progress - Interface functional, limited access.',
       },
-      movieApi: {
-        title: 'Movie Titles API',
-        description: 'Uses a public movie API to build a collection movie list that sorts from A to Z or vice versa. It also counts how many movies in each container and adds user\'s favorite movies into another container.'
+      otakuPlay: {
+        title: 'Otaku Play Studio',
+        description: 'Web interface inspired by anime and gaming culture. Features a visual exploration of otaku content with a modern and interactive design.\n\n⚠️ Project still in development: some future features are planned but not currently active.',
       },
-      calculator: {
-        title: 'Javascript Calculator',
-        description: 'Uses simple algorithm concepts in Javascript to produce an arithmetic result in a terminal.'
-      },
-      saasLanding: {
-        title: 'SaaS Landing Page',
-        description: 'Used HTML concepts such as creating a form and a basic skeleton. It also used components of both the grid and flexbox elements to produce a landing page.'
+      artisanConnect: {
+        title: 'ArtisanConnect',
+        description: 'Collaborative platform connecting artisans and clients. Developed as a team, this project facilitates the discovery of qualified providers and direct contact.\n\n⚠️ Work in Progress - UI and navigation functional.',
       }
     },
     contact: {

@@ -2,7 +2,23 @@ import React from 'react';
 import { Code2, Smartphone, Globe } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { translations } from '../../locales/translations';
-import { motion, Variants } from 'framer-motion';
+import { motion, Variants, useMotionValue, useTransform, animate, useInView } from 'framer-motion';
+import { useRef, useEffect } from 'react';
+
+const Counter: React.FC<{ value: number; duration?: number }> = ({ value, duration = 2 }) => {
+  const count = useMotionValue(0);
+  const rounded = useTransform(count, (latest) => Math.round(latest));
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, amount: 0.5 });
+
+  useEffect(() => {
+    if (isInView) {
+      animate(count, value, { duration: duration, ease: "easeOut" });
+    }
+  }, [isInView, count, value, duration]);
+
+  return <motion.span ref={ref} className="inline-block">{rounded}</motion.span>;
+};
 
 const About: React.FC = () => {
   const { language } = useLanguage();
@@ -43,7 +59,7 @@ const About: React.FC = () => {
   };
 
   return (
-    <section id="about" className="py-16 sm:py-24 md:py-48 bg-background relative overflow-hidden">
+    <section id="about" className="py-8 sm:py-12 md:py-20 lg:py-48 bg-background relative overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-12 sm:gap-16 md:gap-24 items-center">
         {/* Left column: Services */}
         <motion.div
@@ -124,19 +140,25 @@ const About: React.FC = () => {
 
           <motion.div variants={textVariants} className="grid grid-cols-3 gap-4 sm:gap-8 md:gap-16 pt-4 sm:pt-8">
             <div className="space-y-1 sm:space-y-2">
-              <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">120 <span className="text-2xl sm:text-3xl inline-block">+</span></p>
+              <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">
+                <Counter value={120} /> <span className="text-2xl sm:text-3xl inline-block">+</span>
+              </p>
               <p className="text-xs sm:text-sm md:text-base font-medium text-white/40 uppercase tracking-widest leading-tight whitespace-pre-line">
                 {t.completedProjects}
               </p>
             </div>
             <div className="space-y-1 sm:space-y-2">
-              <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">95 <span className="text-2xl sm:text-3xl inline-block">%</span></p>
+              <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">
+                <Counter value={95} /> <span className="text-2xl sm:text-3xl inline-block">%</span>
+              </p>
               <p className="text-xs sm:text-sm md:text-base font-medium text-white/40 uppercase tracking-widest leading-tight whitespace-pre-line">
                 {t.clientSatisfaction}
               </p>
             </div>
             <div className="space-y-1 sm:space-y-2">
-              <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">2 <span className="text-2xl sm:text-3xl inline-block">+</span></p>
+              <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">
+                <Counter value={2} /> <span className="text-2xl sm:text-3xl inline-block">+</span>
+              </p>
               <p className="text-xs sm:text-sm md:text-base font-medium text-white/40 uppercase tracking-widest leading-tight whitespace-pre-line">
                 {t.yearsExperience}
               </p>

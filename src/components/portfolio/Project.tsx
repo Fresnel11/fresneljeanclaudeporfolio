@@ -23,62 +23,31 @@ const Projects: React.FC = () => {
 
   const projects: Project[] = [
     {
-      title: t.battleship.title,
-      tags: ['HTML', 'CSS', 'Javascript', 'Node.js'],
-      description: t.battleship.description,
-      githubUrl: '#',
-      projectUrl: '#',
-      previewType: 'terminal',
-      previewContent: `Hit!
-Enter a location to strike i.e., 'A2' from A-J and 0
--9 F2
-Miss!
-Enter a location to strike i.e., 'A2' from A-J and 0
--9 F1
-Miss!
-Enter a location to strike i.e., 'A2' from A-J and 0
--9 E3
-Hit!
-Enter a location to strike i.e., 'A2' from A-J and 0
--9 D3
-Hit!
-You sunk a Cruiser. There are 4 ships left!`
-    },
-    {
-      title: t.movieApi.title,
-      tags: ['HTML', 'CSS', 'Javascript', 'API', 'Version control'],
-      description: t.movieApi.description,
-      githubUrl: '#',
-      projectUrl: '#',
+      title: t.eLocation.title,
+      tags: ['React', 'Tailwind CSS', 'Vite', 'Frontend'],
+      description: t.eLocation.description,
+      githubUrl: 'https://github.com/Fresnel11',
+      projectUrl: 'https://e-location-nu.vercel.app/',
       previewType: 'image',
-      previewImage: 'https://images.unsplash.com/photo-1485846234645-a62644ef7467?w=800&auto=format&fit=crop&q=60'
+      previewImage: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&auto=format&fit=crop&q=60'
     },
     {
-      title: t.calculator.title,
-      tags: ['HTML', 'CSS', 'Javascript', 'Node.js'],
-      description: t.calculator.description,
-      githubUrl: '#',
-      projectUrl: '#',
-      previewType: 'code',
-      previewContent: `console.log('The result is ' + (a * b));
-} else if (prompt === '/') {
-  console.log('The result is ' + (a / b));
-}
-
-// trying to get the operation from user
-if (prompt === '+' || prompt === '-' || prompt === '*' || prompt === '/') {
-  twoInput();
-  calculateNum(num1, num2);
-} else {`
-    },
-    {
-      title: t.saasLanding.title,
-      tags: ['HTML', 'CSS'],
-      description: t.saasLanding.description,
-      githubUrl: '#',
-      projectUrl: '#',
+      title: t.otakuPlay.title,
+      tags: ['React', 'Framer Motion', 'Tailwind CSS', 'UI/UX'],
+      description: t.otakuPlay.description,
+      githubUrl: 'https://github.com/Fresnel11',
+      projectUrl: 'https://otaku-play-studio.vercel.app/',
       previewType: 'image',
-      previewImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=60'
+      previewImage: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200&auto=format&fit=crop&q=60'
+    },
+    {
+      title: t.artisanConnect.title,
+      tags: ['React', 'Collaboration', 'Tailwind CSS', 'Teamwork'],
+      description: t.artisanConnect.description,
+      githubUrl: 'https://github.com/Fresnel11',
+      projectUrl: 'https://artisanconnect-ten.vercel.app/',
+      previewType: 'image',
+      previewImage: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&auto=format&fit=crop&q=60'
     }
   ];
 
@@ -132,12 +101,19 @@ if (prompt === '+' || prompt === '-' || prompt === '*' || prompt === '/') {
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-3 sm:gap-4 pt-2 sm:pt-4">
-                  <Button size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold bg-primary hover:bg-primary/90 text-white transition-transform hover:scale-105">
-                    {t.viewGithub}
-                  </Button>
-                  <Button variant="ghost" size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold text-white hover:bg-white/5 transition-colors group">
-                    {t.viewProject} <ArrowUpRight className="ml-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" size={18} />
-                  </Button>
+                  {/* Github buttons commented out by user request */}
+                  {/* 
+                  <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+                    <Button size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold bg-primary hover:bg-primary/90 text-white transition-transform hover:scale-105">
+                      {t.viewGithub}
+                    </Button>
+                  </a> 
+                  */}
+                  <a href={project.projectUrl} target="_blank" rel="noopener noreferrer">
+                    <Button variant="ghost" size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold text-white hover:bg-white/5 transition-colors group">
+                      {t.viewProject} <ArrowUpRight className="ml-2 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" size={18} />
+                    </Button>
+                  </a>
                 </div>
               </div>
 
