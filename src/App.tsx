@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { LanguageProvider } from './contexts/LanguageContext';
+import { ThemeProvider } from './contexts/ThemeContext';
 import Navbar from './components/portfolio/Navbar';
 import Hero from './components/portfolio/Hero';
 import Skills from './components/portfolio/Skills';
@@ -29,20 +30,22 @@ function App() {
   }, []);
 
   return (
-    <LanguageProvider>
-      <div className="bg-background text-foreground selection:bg-primary/30 selection:text-white">
-        <Navbar />
-        <main>
-          <Hero />
-          <Skills />
-          <About />
-          <Projects />
-          <Contact />
-        </main>
-        <Footer />
-        <ScrollToTop />
-      </div>
-    </LanguageProvider>
+    <ThemeProvider>
+      <LanguageProvider>
+        <div className="bg-background text-foreground selection:bg-primary/30 selection:text-white transition-colors duration-300">
+          <Navbar />
+          <main>
+            <Hero />
+            <Skills />
+            <About />
+            <Projects />
+            <Contact />
+          </main>
+          <Footer />
+          <ScrollToTop />
+        </div>
+      </LanguageProvider>
+    </ThemeProvider>
   );
 }
 

@@ -61,7 +61,7 @@ const Projects: React.FC = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <h2 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-white">
+          <h2 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-foreground">
             {t.title}
           </h2>
           <div className="flex justify-center">
@@ -82,7 +82,7 @@ const Projects: React.FC = () => {
               {/* Project Info */}
               <div className="flex-1 space-y-6 sm:space-y-8">
                 <div className="space-y-3 sm:space-y-4">
-                  <h3 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-white">
+                  <h3 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight text-foreground">
                     {project.title}
                   </h3>
                   <div className="flex flex-wrap gap-2 sm:gap-3">
@@ -90,7 +90,7 @@ const Projects: React.FC = () => {
                       <Badge
                         key={tag}
                         variant="secondary"
-                        className="bg-secondary/50 text-white/60 hover:text-white transition-colors rounded-full px-3 sm:px-4 py-1 text-xs sm:text-sm font-medium border-none"
+                        className="bg-secondary/50 text-foreground/60 hover:text-foreground transition-colors rounded-full px-3 sm:px-4 py-1 text-xs sm:text-sm font-medium border-none"
                       >
                         {tag}
                       </Badge>
@@ -125,13 +125,13 @@ const Projects: React.FC = () => {
                     ${index % 2 === 0 ? 'md:group-hover:rotate-1' : 'md:group-hover:-rotate-1'} md:group-hover:scale-105
                   `}>
                     {project.previewType === 'terminal' || project.previewType === 'code' ? (
-                      <div className="bg-[#0b1120] p-4 sm:p-8 min-h-[200px] sm:min-h-[300px] font-mono text-xs sm:text-sm leading-relaxed">
+                      <div className="bg-muted p-4 sm:p-8 min-h-[200px] sm:min-h-[300px] font-mono text-xs sm:text-sm leading-relaxed">
                         <div className="flex gap-1.5 mb-4 sm:mb-6">
                           <div className="w-2 h-2 sm:w-3 sm:h-3 rounded-full bg-red-500/20"></div>
                           <div className="w-2 h-2 sm:w-3 sm:h-3 rounded-full bg-yellow-500/20"></div>
                           <div className="w-2 h-2 sm:w-3 sm:h-3 rounded-full bg-green-500/20"></div>
                         </div>
-                        <pre className="text-white/80 whitespace-pre-wrap selection:bg-primary/30">
+                        <pre className="text-foreground/80 whitespace-pre-wrap selection:bg-primary/30">
                           {project.previewContent}
                         </pre>
                       </div>

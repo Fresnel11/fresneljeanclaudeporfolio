@@ -130,7 +130,7 @@ const About: React.FC = () => {
           variants={containerVariants}
         >
           <div className="space-y-4 sm:space-y-6">
-            <motion.h2 variants={textVariants} className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-white">
+            <motion.h2 variants={textVariants} className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight text-foreground">
               {t.title}
             </motion.h2>
             <motion.p variants={textVariants} className="text-base sm:text-lg md:text-xl leading-relaxed text-secondary-foreground">
@@ -143,7 +143,7 @@ const About: React.FC = () => {
               <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">
                 <Counter value={120} /> <span className="text-2xl sm:text-3xl inline-block">+</span>
               </p>
-              <p className="text-xs sm:text-sm md:text-base font-medium text-white/40 uppercase tracking-widest leading-tight whitespace-pre-line">
+              <p className="text-xs sm:text-sm md:text-base font-medium text-foreground/40 uppercase tracking-widest leading-tight whitespace-pre-line">
                 {t.completedProjects}
               </p>
             </div>
@@ -151,7 +151,7 @@ const About: React.FC = () => {
               <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">
                 <Counter value={95} /> <span className="text-2xl sm:text-3xl inline-block">%</span>
               </p>
-              <p className="text-xs sm:text-sm md:text-base font-medium text-white/40 uppercase tracking-widest leading-tight whitespace-pre-line">
+              <p className="text-xs sm:text-sm md:text-base font-medium text-foreground/40 uppercase tracking-widest leading-tight whitespace-pre-line">
                 {t.clientSatisfaction}
               </p>
             </div>
@@ -159,7 +159,7 @@ const About: React.FC = () => {
               <p className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-primary">
                 <Counter value={2} /> <span className="text-2xl sm:text-3xl inline-block">+</span>
               </p>
-              <p className="text-xs sm:text-sm md:text-base font-medium text-white/40 uppercase tracking-widest leading-tight whitespace-pre-line">
+              <p className="text-xs sm:text-sm md:text-base font-medium text-foreground/40 uppercase tracking-widest leading-tight whitespace-pre-line">
                 {t.yearsExperience}
               </p>
             </div>

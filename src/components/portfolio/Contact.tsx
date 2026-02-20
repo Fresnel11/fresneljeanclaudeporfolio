@@ -36,7 +36,7 @@ const Contact: React.FC = () => {
         },
         EMAILJS_CONFIG.PUBLIC_KEY
       );
-      
+
       setSubmitStatus('success');
       setFormData({ name: '', email: '', message: '' });
       setTimeout(() => setSubmitStatus('idle'), 5000);
@@ -90,7 +90,7 @@ const Contact: React.FC = () => {
                     onFocus={() => setFocusedField('name')}
                     onBlur={() => setFocusedField(null)}
                     required
-                    className="bg-transparent !border-0 !border-b border-border/60 rounded-none px-0 h-10 sm:h-12 !ring-0 !ring-offset-0 !outline-none focus-visible:!ring-0 focus-visible:!ring-offset-0 focus-visible:!outline-none transition-all placeholder:text-white/30 text-base shadow-none"
+                    className="bg-transparent !border-0 !border-b border-border/60 rounded-none px-0 h-10 sm:h-12 !ring-0 !ring-offset-0 !outline-none focus-visible:!ring-0 focus-visible:!ring-offset-0 focus-visible:!outline-none transition-all placeholder:text-foreground/30 text-base shadow-none"
                   />
                   <motion.div
                     className="absolute bottom-0 left-0 right-0 h-[1px] bg-primary origin-center pointer-events-none"
@@ -102,7 +102,7 @@ const Contact: React.FC = () => {
               </div>
 
               <div className="space-y-2 group relative">
-                <label className={`text-sm font-medium transition-colors duration-300 ${focusedField === 'email' ? 'text-primary' : 'text-white/70'}`}>
+                <label className={`text-sm font-medium transition-colors duration-300 ${focusedField === 'email' ? 'text-primary' : 'text-foreground/70'}`}>
                   {t.emailLabel}
                 </label>
                 <div className="relative">
@@ -114,7 +114,7 @@ const Contact: React.FC = () => {
                     onFocus={() => setFocusedField('email')}
                     onBlur={() => setFocusedField(null)}
                     required
-                    className="bg-transparent !border-0 !border-b border-border/60 rounded-none px-0 h-10 sm:h-12 !ring-0 !ring-offset-0 !outline-none focus-visible:!ring-0 focus-visible:!ring-offset-0 focus-visible:!outline-none transition-all placeholder:text-white/30 text-base shadow-none"
+                    className="bg-transparent !border-0 !border-b border-border/60 rounded-none px-0 h-10 sm:h-12 !ring-0 !ring-offset-0 !outline-none focus-visible:!ring-0 focus-visible:!ring-offset-0 focus-visible:!outline-none transition-all placeholder:text-foreground/30 text-base shadow-none"
                   />
                   <motion.div
                     className="absolute bottom-0 left-0 right-0 h-[1px] bg-primary origin-center pointer-events-none"
@@ -126,7 +126,7 @@ const Contact: React.FC = () => {
               </div>
 
               <div className="space-y-2 group relative">
-                <label className={`text-sm font-medium transition-colors duration-300 ${focusedField === 'message' ? 'text-primary' : 'text-white/70'}`}>
+                <label className={`text-sm font-medium transition-colors duration-300 ${focusedField === 'message' ? 'text-primary' : 'text-foreground/70'}`}>
                   {t.messageLabel}
                 </label>
                 <div className="relative">
@@ -137,7 +137,7 @@ const Contact: React.FC = () => {
                     onFocus={() => setFocusedField('message')}
                     onBlur={() => setFocusedField(null)}
                     required
-                    className="bg-transparent !border-0 !border-b border-border/60 rounded-none px-0 min-h-[100px] sm:min-h-[120px] !ring-0 !ring-offset-0 !outline-none focus-visible:!ring-0 focus-visible:!ring-offset-0 focus-visible:!outline-none transition-all resize-none placeholder:text-white/30 text-base shadow-none"
+                    className="bg-transparent !border-0 !border-b border-border/60 rounded-none px-0 min-h-[100px] sm:min-h-[120px] !ring-0 !ring-offset-0 !outline-none focus-visible:!ring-0 focus-visible:!ring-offset-0 focus-visible:!outline-none transition-all resize-none placeholder:text-foreground/30 text-base shadow-none"
                   />
                   <motion.div
                     className="absolute bottom-0 left-0 right-0 h-[1px] bg-primary origin-center pointer-events-none"
@@ -149,15 +149,15 @@ const Contact: React.FC = () => {
               </div>
 
               <div className="pt-4 sm:pt-8">
-                <Button 
-                  type="submit" 
-                  size="lg" 
+                <Button
+                  type="submit"
+                  size="lg"
                   disabled={isSubmitting}
                   className="rounded-none h-12 sm:h-14 px-8 sm:px-12 text-sm sm:text-base font-semibold bg-primary hover:bg-primary/90 text-white transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/20 w-full sm:w-auto disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {isSubmitting ? (language === 'fr' ? 'Envoi...' : 'Sending...') : t.submitButton}
                 </Button>
-                
+
                 <AnimatePresence>
                   {submitStatus === 'success' && (
                     <motion.div
@@ -177,7 +177,7 @@ const Contact: React.FC = () => {
                       </Alert>
                     </motion.div>
                   )}
-                  
+
                   {submitStatus === 'error' && (
                     <motion.div
                       initial={{ opacity: 0, y: -10 }}

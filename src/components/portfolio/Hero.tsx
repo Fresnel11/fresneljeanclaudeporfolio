@@ -16,9 +16,9 @@ const Hero: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
         <div className="space-y-6 sm:space-y-8 animate-fade-in">
           <div className="space-y-3 sm:space-y-4">
-            <h2 className="text-2xl sm:text-3xl font-light tracking-tight text-white/80">{t.greeting}<span className="text-primary font-bold ml-1">.</span></h2>
+            <h2 className="text-2xl sm:text-3xl font-light tracking-tight text-foreground/80">{t.greeting}<span className="text-primary font-bold ml-1">.</span></h2>
             <div className="relative inline-block">
-              <span className="text-lg sm:text-xl font-medium tracking-wide text-white/60">
+              <span className="text-lg sm:text-xl font-medium tracking-wide text-foreground/60">
                 {introPrefix}
                 <TypeAnimation
                   sequence={[
@@ -35,7 +35,7 @@ const Hero: React.FC = () => {
               </span>
               <div className="absolute -bottom-2 left-0 w-20 sm:w-24 h-[1px] bg-primary/60"></div>
             </div>
-            <h1 className="text-4xl sm:text-6xl md:text-8xl font-extrabold leading-tight tracking-tight text-white">
+            <h1 className="text-4xl sm:text-6xl md:text-8xl font-extrabold leading-tight tracking-tight text-foreground">
               {t.title}
             </h1>
           </div>

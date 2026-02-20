@@ -1,10 +1,12 @@
 import React from 'react';
 import { SiGmail, SiGithub, SiFacebook, SiWhatsapp } from 'react-icons/si';
 import { useLanguage } from '../../contexts/LanguageContext';
+import { useTheme } from '../../contexts/ThemeContext';
 import { translations } from '../../locales/translations';
 
 const Footer: React.FC = () => {
   const { language } = useLanguage();
+  const { theme } = useTheme();
   const t = translations[language].footer;
 
   const socialLinks = [
@@ -19,8 +21,8 @@ const Footer: React.FC = () => {
       name: 'GitHub',
       icon: SiGithub,
       href: 'https://github.com/Fresnel11',
-      color: '#ffffff',
-      hoverColor: 'hover:bg-white/10 hover:border-white/40'
+      color: theme === 'dark' ? '#ffffff' : '#000000',
+      hoverColor: 'hover:bg-foreground/10 hover:border-foreground/40'
     },
     {
       name: 'Facebook',
@@ -39,13 +41,13 @@ const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="py-16 sm:py-24 border-t border-border/10 bg-[#0b1120]">
+    <footer className="py-16 sm:py-24 border-t border-border/10">
       <div className="container mx-auto px-4 sm:px-6 text-center space-y-8 sm:space-y-12">
         <div className="space-y-4 sm:space-y-6">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tighter text-white px-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tighter text-foreground px-4">
             {t.title}
           </h2>
-          <p className="text-sm md:text-base font-medium text-white/40 max-w-md mx-auto leading-relaxed px-4">
+          <p className="text-sm md:text-base font-medium text-foreground/40 max-w-md mx-auto leading-relaxed px-4">
             {t.description}
           </p>
         </div>
@@ -57,7 +59,7 @@ const Footer: React.FC = () => {
               href={social.href}
               target="_blank"
               rel="noopener noreferrer"
-              className={`w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-white/5 border border-white/10 transition-all duration-300 group ${social.hoverColor}`}
+              className={`w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-full bg-foreground/5 border border-foreground/10 transition-all duration-300 group ${social.hoverColor}`}
               title={social.name}
             >
               <social.icon
