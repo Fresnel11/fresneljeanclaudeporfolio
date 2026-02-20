@@ -41,12 +41,12 @@ const Hero: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap gap-3 sm:gap-4">
-            <Button size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold bg-primary hover:bg-primary/90 text-white">
-              {t.projectButton}
+            <Button asChild size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold bg-primary hover:bg-primary/90 text-white">
+              <a href="#contacts">{t.projectButton}</a>
             </Button>
-            <Button variant="outline" size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold border-white text-white hover:bg-white/10 transition-colors">
+            {/* <Button variant="outline" size="lg" className="rounded-none h-12 sm:h-14 px-6 sm:px-8 text-sm sm:text-base font-semibold border-white text-white hover:bg-white/10 transition-colors">
               {t.resumeButton}
-            </Button>
+            </Button> */}
           </div>
         </div>
 

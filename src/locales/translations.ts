@@ -33,7 +33,7 @@ export const translations = {
       },
       otakuPlay: {
         title: 'Otaku Play Studio',
-        description: 'Interface web inspirée de la culture anime et gaming. Propose une exploration visuelle de contenus otaku avec un design moderne et interactif.\n\n⚠️ Projet toujours en développement : certaines fonctionnalités futures sont prévues mais non actives pour l’inst',
+        description: 'Interface web inspirée de la culture anime et gaming. Propose une exploration visuelle de contenus otaku avec un design moderne et interactif.\n\n⚠️ Projet toujours en développement : certaines fonctionnalités futures sont prévues mais non actives pour l’instant.',
       },
       artisanConnect: {
         title: 'ArtisanConnect',
